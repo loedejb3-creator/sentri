@@ -1,0 +1,5 @@
+# sentri self-scan exclusions:
+# rules.py defines the detection patterns themselves
+src/sentri/rules.py
+# README documents the patterns
+README.md
